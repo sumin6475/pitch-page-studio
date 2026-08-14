@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Node / Next (the starter has its own .gitignore too)
+node_modules/
+.next/
+out/
+build/
+*.tsbuildinfo
+
+# Vercel
+.vercel
+.env*.local
+
+# Local project-management notes (not part of the published studio)
+MEMORY.md
+inputs/*.md
+!inputs/project-intake.md
